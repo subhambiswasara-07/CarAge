@@ -1,0 +1,907 @@
+/* =========================================================
+   CARAGE LOGIN PAGE
+   ALL CLASS NAMES ARE UNIQUE
+========================================================= */
+
+.ca-login-page {
+  position: relative;
+
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 30px 20px;
+
+  background: #000;
+
+  color: #fff;
+
+  overflow: hidden;
+
+  font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+}
+
+
+/* =========================================================
+   BACKGROUND
+========================================================= */
+
+.ca-login-page::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(255, 0, 0, 0.07),
+      transparent 45%
+    ),
+    linear-gradient(
+      135deg,
+      #000 0%,
+      #050505 50%,
+      #000 100%
+    );
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   BACKGROUND GRID
+========================================================= */
+
+.ca-login-bg-grid {
+  position: absolute;
+
+  left: -10%;
+  bottom: -15%;
+
+  width: 120%;
+  height: 50%;
+
+  background-image:
+    linear-gradient(
+      rgba(255, 0, 0, 0.12) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(255, 0, 0, 0.12) 1px,
+      transparent 1px
+    );
+
+  background-size: 40px 40px;
+
+  transform:
+    perspective(500px)
+    rotateX(55deg);
+
+  transform-origin: bottom;
+
+  opacity: 0.45;
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   RED GLOW
+========================================================= */
+
+.ca-login-glow {
+  position: absolute;
+
+  width: 280px;
+  height: 280px;
+
+  border-radius: 50%;
+
+  background: #ff0000;
+
+  filter: blur(170px);
+
+  opacity: 0.06;
+
+  pointer-events: none;
+}
+
+.ca-login-glow-one {
+  top: 5%;
+  left: 5%;
+}
+
+.ca-login-glow-two {
+  right: 5%;
+  bottom: 5%;
+}
+
+
+/* =========================================================
+   CIRCUIT DECORATION
+========================================================= */
+
+.ca-login-circuit {
+  position: absolute;
+
+  width: 220px;
+  height: 160px;
+
+  border-color: rgba(255, 0, 0, 0.35);
+
+  opacity: 0.5;
+
+  pointer-events: none;
+}
+
+.ca-login-circuit-left {
+  left: -30px;
+  top: 35%;
+
+  border-top: 1px solid #ff1111;
+  border-right: 1px solid #ff1111;
+
+  transform:
+    perspective(400px)
+    rotateY(20deg);
+}
+
+.ca-login-circuit-right {
+  right: -30px;
+  top: 35%;
+
+  border-top: 1px solid #ff1111;
+  border-left: 1px solid #ff1111;
+
+  transform:
+    perspective(400px)
+    rotateY(-20deg);
+}
+
+
+/* =========================================================
+   LOGIN CARD
+   SMALLER SIZE
+========================================================= */
+
+.ca-login-card {
+  position: relative;
+
+  z-index: 5;
+
+  width: min(100%, 560px);
+
+  padding: 42px 48px 38px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.075),
+      rgba(255, 255, 255, 0.015)
+    );
+
+  border: 1px solid rgba(255, 255, 255, 0.18);
+
+  border-radius: 22px;
+
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+
+  box-shadow:
+    0 0 50px rgba(255, 0, 0, 0.07),
+    inset 0 0 35px rgba(255, 255, 255, 0.02);
+
+  overflow: hidden;
+}
+
+
+/* Top red glow */
+
+.ca-login-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 10%;
+  right: 10%;
+
+  height: 2px;
+
+  background: #ff1616;
+
+  box-shadow:
+    0 0 12px #ff1616,
+    0 0 25px rgba(255, 0, 0, 0.8);
+}
+
+
+/* =========================================================
+   CARD CORNERS
+========================================================= */
+
+.ca-login-corner {
+  position: absolute;
+
+  width: 27px;
+  height: 27px;
+
+  pointer-events: none;
+}
+
+.ca-login-corner-tl {
+  top: 18px;
+  left: 18px;
+
+  border-top: 2px solid #ff1717;
+  border-left: 2px solid #ff1717;
+}
+
+.ca-login-corner-tr {
+  top: 18px;
+  right: 18px;
+
+  border-top: 2px solid #ff1717;
+  border-right: 2px solid #ff1717;
+}
+
+.ca-login-corner-bl {
+  bottom: 18px;
+  left: 18px;
+
+  border-bottom: 2px solid #ff1717;
+  border-left: 2px solid #ff1717;
+}
+
+.ca-login-corner-br {
+  bottom: 18px;
+  right: 18px;
+
+  border-bottom: 2px solid #ff1717;
+  border-right: 2px solid #ff1717;
+}
+
+
+/* =========================================================
+   CARAGE BRAND
+========================================================= */
+
+.ca-login-brand {
+  text-align: center;
+
+  font-size: clamp(42px, 5vw, 58px);
+
+  font-weight: 900;
+
+  font-style: italic;
+
+  letter-spacing: -3px;
+
+  line-height: 1;
+
+  margin-bottom: 20px;
+}
+
+.ca-login-brand-white {
+  color: #fff;
+}
+
+.ca-login-brand-red {
+  color: #ff1010;
+
+  text-shadow:
+    0 0 14px rgba(255, 0, 0, 0.45);
+}
+
+
+/* =========================================================
+   BRAND LINE
+========================================================= */
+
+.ca-login-brand-line {
+  width: 100%;
+
+  height: 1px;
+
+  margin-bottom: 27px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      #ff1616,
+      transparent
+    );
+
+  box-shadow:
+    0 0 8px rgba(255, 0, 0, 0.7);
+}
+
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.ca-login-heading {
+  text-align: center;
+
+  margin-bottom: 25px;
+}
+
+.ca-login-heading h1 {
+  margin-bottom: 8px;
+
+  font-size: clamp(19px, 2.5vw, 25px);
+
+  font-weight: 700;
+
+  letter-spacing: 5px;
+}
+
+.ca-login-heading h1 span {
+  color: #ff1111;
+}
+
+.ca-login-heading p {
+  color: #888;
+
+  font-size: 14px;
+
+  letter-spacing: 0.8px;
+}
+
+
+/* =========================================================
+   FORM
+========================================================= */
+
+.ca-login-form {
+  width: 100%;
+}
+
+
+/* =========================================================
+   INPUT
+========================================================= */
+
+.ca-login-input-group {
+  position: relative;
+
+  width: 100%;
+  height: 57px;
+
+  display: flex;
+  align-items: center;
+
+  margin-bottom: 13px;
+
+  background: rgba(0, 0, 0, 0.4);
+
+  border: 1px solid rgba(255, 255, 255, 0.18);
+
+  border-left: 2px solid #ff1111;
+
+  border-radius: 8px;
+
+  transition: 0.3s ease;
+}
+
+.ca-login-input-group:hover,
+.ca-login-input-group:focus-within {
+  border-color: rgba(255, 20, 20, 0.65);
+
+  box-shadow:
+    0 0 18px rgba(255, 0, 0, 0.1),
+    inset 0 0 12px rgba(255, 0, 0, 0.03);
+}
+
+
+/* =========================================================
+   INPUT ICON
+========================================================= */
+
+.ca-login-input-icon {
+  width: 52px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  flex-shrink: 0;
+}
+
+.ca-login-input-icon svg {
+  width: 21px;
+  height: 21px;
+
+  fill: none;
+
+  stroke: #fff;
+
+  stroke-width: 1.7;
+
+  stroke-linecap: round;
+
+  stroke-linejoin: round;
+
+  transition: 0.3s ease;
+}
+
+.ca-login-input-group:focus-within
+.ca-login-input-icon svg {
+  stroke: #ff1717;
+
+  filter:
+    drop-shadow(
+      0 0 5px rgba(255, 0, 0, 0.7)
+    );
+}
+
+
+/* =========================================================
+   INPUT FIELD
+========================================================= */
+
+.ca-login-input-group input {
+  width: 100%;
+  height: 100%;
+
+  padding: 0 15px 0 0;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: #fff;
+
+  font-size: 14px;
+}
+
+.ca-login-input-group input::placeholder {
+  color: #707070;
+}
+
+
+/* =========================================================
+   PASSWORD TOGGLE
+========================================================= */
+
+.ca-login-password-toggle {
+  width: 45px;
+
+  flex-shrink: 0;
+
+  border: none;
+
+  outline: none;
+
+  background: transparent;
+
+  color: #ff1616;
+
+  font-size: 15px;
+
+  cursor: pointer;
+
+  padding: 0;
+}
+
+
+/* =========================================================
+   LOGIN BUTTON
+========================================================= */
+
+.ca-login-submit {
+  position: relative;
+
+  width: 100%;
+  height: 59px;
+
+  margin-top: 5px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 17px;
+
+  border: 1px solid #ff2222;
+
+  border-radius: 8px;
+
+  background:
+    linear-gradient(
+      180deg,
+      #ff2929,
+      #c40000
+    );
+
+  color: #fff;
+
+  font-size: 14px;
+
+  font-weight: 800;
+
+  letter-spacing: 3px;
+
+  cursor: pointer;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 0 18px rgba(255, 0, 0, 0.2);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+
+/* Button shine */
+
+.ca-login-submit::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: -120%;
+
+  width: 70%;
+  height: 100%;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.22),
+      transparent
+    );
+
+  transform: skewX(-25deg);
+
+  transition: 0.5s ease;
+}
+
+.ca-login-submit:hover::before {
+  left: 140%;
+}
+
+.ca-login-submit:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 0 25px rgba(255, 0, 0, 0.35);
+}
+
+.ca-login-submit:active {
+  transform: scale(0.98);
+}
+
+
+/* =========================================================
+   ARROW
+========================================================= */
+
+.ca-login-arrow {
+  font-size: 24px;
+
+  line-height: 0;
+
+  font-weight: 300;
+}
+
+
+/* =========================================================
+   DIVIDER
+========================================================= */
+
+.ca-login-divider {
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+
+  margin: 24px 0;
+}
+
+.ca-login-divider span {
+  flex: 1;
+
+  height: 1px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.18)
+    );
+}
+
+.ca-login-divider span:last-child {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.18),
+      transparent
+    );
+}
+
+.ca-login-divider p {
+  color: #666;
+
+  font-size: 12px;
+}
+
+
+/* =========================================================
+   BOTTOM LINKS
+========================================================= */
+
+.ca-login-links {
+  width: 100%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 15px;
+}
+
+.ca-login-links button {
+  position: relative;
+
+  border: none;
+
+  background: transparent;
+
+  color: #ddd;
+
+  font-size: 13px;
+
+  cursor: pointer;
+
+  padding-bottom: 6px;
+
+  transition: 0.25s ease;
+}
+
+.ca-login-links button::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  bottom: 0;
+
+  width: 0;
+  height: 1px;
+
+  background: #ff1111;
+
+  box-shadow:
+    0 0 7px rgba(255, 0, 0, 0.8);
+
+  transition: width 0.3s ease;
+}
+
+.ca-login-links button:hover::after {
+  width: 100%;
+}
+
+
+/* Forgot password */
+
+.ca-login-forgot {
+  color: #ff1717 !important;
+}
+
+
+/* Home */
+
+.ca-login-home:hover {
+  color: #fff;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .ca-login-page {
+    padding: 25px 18px;
+  }
+
+  .ca-login-card {
+    width: min(100%, 500px);
+
+    padding: 38px 40px 34px;
+  }
+
+  .ca-login-brand {
+    font-size: 50px;
+  }
+
+  .ca-login-input-group {
+    height: 55px;
+  }
+
+  .ca-login-submit {
+    height: 57px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+  .ca-login-page {
+    padding: 18px 13px;
+  }
+
+  .ca-login-card {
+    width: min(100%, 390px);
+
+    padding: 34px 23px 30px;
+
+    border-radius: 18px;
+  }
+
+  .ca-login-brand {
+    font-size: 44px;
+
+    margin-bottom: 17px;
+  }
+
+  .ca-login-brand-line {
+    margin-bottom: 23px;
+  }
+
+  .ca-login-heading {
+    margin-bottom: 22px;
+  }
+
+  .ca-login-heading h1 {
+    font-size: 18px;
+
+    letter-spacing: 3.5px;
+  }
+
+  .ca-login-heading p {
+    font-size: 13px;
+  }
+
+  .ca-login-input-group {
+    height: 53px;
+
+    margin-bottom: 11px;
+  }
+
+  .ca-login-input-icon {
+    width: 48px;
+  }
+
+  .ca-login-input-icon svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .ca-login-input-group input {
+    font-size: 13px;
+  }
+
+  .ca-login-submit {
+    height: 55px;
+
+    font-size: 13px;
+
+    letter-spacing: 2.5px;
+  }
+
+  .ca-login-divider {
+    margin: 21px 0;
+  }
+
+  .ca-login-links button {
+    font-size: 12px;
+  }
+
+  .ca-login-corner {
+    width: 21px;
+    height: 21px;
+  }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+  .ca-login-page {
+    padding: 12px 9px;
+  }
+
+  .ca-login-card {
+    width: 100%;
+
+    padding: 28px 17px 25px;
+  }
+
+  .ca-login-brand {
+    font-size: 40px;
+  }
+
+  .ca-login-heading h1 {
+    font-size: 16px;
+
+    letter-spacing: 2.5px;
+  }
+
+  .ca-login-heading p {
+    font-size: 12px;
+  }
+
+  .ca-login-input-group {
+    height: 50px;
+  }
+
+  .ca-login-input-icon {
+    width: 43px;
+  }
+
+  .ca-login-input-group input {
+    font-size: 12px;
+  }
+
+  .ca-login-submit {
+    height: 52px;
+  }
+
+  .ca-login-links button {
+    font-size: 11px;
+  }
+
+  .ca-login-corner {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+
+/* =========================================================
+   LARGE DESKTOP
+========================================================= */
+
+@media (min-width: 1400px) {
+
+  .ca-login-card {
+    width: 570px;
+
+    padding: 44px 50px 40px;
+  }
+}
