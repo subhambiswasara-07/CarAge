@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { View1 , View2 } from './view';
+import { View1 , View2 } from './View';
 
 const Four = () => {
   const [isView,SetView]=useState(true)
