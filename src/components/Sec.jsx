@@ -55,6 +55,8 @@ const Sec = () => {
           className="first-img sec-div"
           onMouseEnter={() => setHover(false)}
           onMouseLeave={() => setHover(true)}
+          onTouchStart={() => setHover(true)}
+          onTouchEnd={() => setHover(false)}
         >
           {isHover ? <Over /> : <Overlay />}
         </div>
@@ -63,6 +65,8 @@ const Sec = () => {
           className="cen-img sec-div"
           onMouseEnter={() => setHover2(false)}
           onMouseLeave={() => setHover2(true)}
+          onTouchStart={() => setHover2(true)}
+          onTouchEnd={() => setHover2(false)}
         >
           {isHover2 ? <Over2 /> : <Overlay2 />}
         </div>
@@ -71,6 +75,8 @@ const Sec = () => {
           className="sec-img sec-div"
           onMouseEnter={() => setHover3(false)}
           onMouseLeave={() => setHover3(true)}
+          onTouchStart={() => setHover3(true)}
+          onTouchEnd={() => setHover3(false)}
         >
           {isHover3 ? <Over3 /> : <Overlay3 />}
         </div>

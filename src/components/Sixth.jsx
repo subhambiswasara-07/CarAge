@@ -56,15 +56,14 @@ const Sixth = () => {
           {question.map((q) => {
              
             return (
-               
               <div
                 className="q-div"
                 key={q.id}
-                onMouseEnter={()=>SetHoverId(q.id)}
-                onMouseLeave={()=>SetHoverId(null) }
+                onMouseEnter={() => SetHoverId(q.id)}
+                onMouseLeave={() => SetHoverId(null)}
               >
                 <h3 className="q-head">{q.que}</h3>
-                <p className={hoverID === q.id ? 'q-para-2':'q-para'}>
+                <p className={hoverID === q.id ? "q-para-2" : "q-para"}>
                   {q.ans}
                 </p>
                 <hr className="q-hr" />
